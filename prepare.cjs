@@ -1,0 +1,1 @@
+const fs=require('node:fs');fs.mkdirSync('public',{recursive:true});for(const f of ['index.html','app.js','data.js','style.css','manifest.json','icon.svg','sw.js','upgrade.js','cloud.js','mentor.js'])fs.copyFileSync(f,'public/'+f);
